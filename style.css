@@ -1,0 +1,96 @@
+/* --- Variables de Couleurs Style Duolingo --- */
+:root {
+    --duo-green-primary: #58cc02; /* Vert Duolingo */
+    --duo-green-dark: #58a700;   /* Vert plus foncé pour hover */
+    --duo-blue-primary: #1cb0f6; /* Bleu Duolingo */
+    --duo-blue-dark: #1899e6;    /* Bleu plus foncé pour hover */
+    --duo-gray: #e5e5e5;         /* Gris clair pour fond ou bordures */
+    --duo-dark-text: #4b4b4b;    /* Texte sombre */
+    --duo-light-text: #777;      /* Texte secondaire */
+    --duo-white: #ffffff;
+    --duo-red: #ea2b2b;          /* Rouge pour l'erreur */
+    --duo-shadow: rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Avenir Next', 'Nunito', sans-serif; /* Police moderne */
+    background: linear-gradient(135deg, var(--duo-blue-primary), var(--duo-green-primary)); /* Dégradé frais */
+    color: var(--duo-dark-text);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: var(--duo-green-primary);
+    color: var(--duo-white);
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px var(--duo-shadow);
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-bottom: 30px;
+}
+
+h1 {
+    margin: 0 0 5px 0;
+    font-size: 2.8em;
+    font-weight: 800; /* Plus gras */
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+header p {
+    font-size: 1.1em;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+#quiz-container {
+    max-width: 800px;
+    margin: 20px auto; /* Moins de marge pour être plus central */
+    background: var(--duo-white);
+    padding: 30px;
+    border-radius: 20px; /* Coins plus arrondis */
+    box-shadow: 0 10px 30px var(--duo-shadow);
+    flex-grow: 1; /* Permet au conteneur de prendre l'espace disponible */
+}
+
+#score-display {
+    text-align: right;
+    font-weight: bold;
+    font-size: 1.2em;
+    color: var(--duo-dark-text); /* Couleur de texte plus foncée */
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 1px dashed var(--duo-gray); /* Bordure discrète */
+}
+
+.question-title {
+    font-size: 1.6em; /* Plus grand */
+    color: var(--duo-dark-text);
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--duo-gray);
+    text-align: center;
+}
+
+.question-text {
+    font-size: 1.25em;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    text-align: center; /* Centrer la question aussi */
+}
+
+/* Style des options de réponse type "carte" Duolingo */
+.answer-options button {
+    display: flex; /* Utiliser flexbox pour centrer le texte */
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 60px; /* Hauteur minimale */
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    background-color: var(--duo-gray);
+    border: 2px solid var(--duo
